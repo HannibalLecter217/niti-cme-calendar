@@ -1,0 +1,279 @@
+{
+  "format": 2,
+  "source": "CME Group Holiday and Trading Hours, cmegroup.com/trading-hours.html",
+  "checked": "2026-11-28",
+  "from": "2026-11-26",
+  "to": "2027-12-31",
+  "groups": {
+    "equity": {
+      "to": "2027-12-31",
+      "days": {
+        "2026-11-26": {
+          "k": "early",
+          "t": "12:00",
+          "why": "Thanksgiving Day",
+          "ok": true
+        },
+        "2026-11-27": {
+          "k": "early",
+          "t": "12:15",
+          "why": "Day after Thanksgiving",
+          "ok": true
+        },
+        "2026-12-24": {
+          "k": "early",
+          "t": "12:15",
+          "why": "Christmas Eve",
+          "ok": true
+        },
+        "2026-12-25": {
+          "k": "closed",
+          "why": "Christmas Day",
+          "ok": true
+        },
+        "2027-01-01": {
+          "k": "closed",
+          "why": "New Year’s Day",
+          "ok": true
+        },
+        "2027-01-18": {
+          "k": "early",
+          "t": "12:00",
+          "why": "Martin Luther King Jr. Day",
+          "ok": true
+        },
+        "2027-02-15": {
+          "k": "early",
+          "t": "12:00",
+          "why": "Presidents’ Day",
+          "ok": true
+        },
+        "2027-03-26": {
+          "k": "closed",
+          "why": "Good Friday",
+          "ok": true
+        },
+        "2027-05-31": {
+          "k": "early",
+          "t": "12:00",
+          "why": "Memorial Day",
+          "ok": true
+        },
+        "2027-06-18": {
+          "k": "early",
+          "t": "12:00",
+          "why": "Juneteenth (observed)",
+          "ok": true
+        },
+        "2027-07-05": {
+          "k": "early",
+          "t": "12:00",
+          "why": "Independence Day (observed)",
+          "ok": true
+        },
+        "2027-09-06": {
+          "k": "early",
+          "t": "12:00",
+          "why": "Labor Day",
+          "ok": true
+        },
+        "2027-11-25": {
+          "k": "early",
+          "t": "12:00",
+          "why": "Thanksgiving Day",
+          "ok": true
+        },
+        "2027-11-26": {
+          "k": "early",
+          "t": "12:15",
+          "why": "Day after Thanksgiving",
+          "ok": true
+        },
+        "2027-12-24": {
+          "k": "closed",
+          "why": "Christmas Day (observed)",
+          "ok": true
+        }
+      }
+    },
+    "gold": {
+      "to": "2027-12-31",
+      "days": {
+        "2026-11-26": {
+          "k": "early",
+          "t": "13:30",
+          "why": "Thanksgiving Day",
+          "ok": true
+        },
+        "2026-11-27": {
+          "k": "early",
+          "t": "13:45",
+          "why": "Day after Thanksgiving",
+          "ok": true
+        },
+        "2026-12-24": {
+          "k": "early",
+          "t": "12:45",
+          "why": "Christmas Eve",
+          "ok": true
+        },
+        "2026-12-25": {
+          "k": "closed",
+          "why": "Christmas Day",
+          "ok": true
+        },
+        "2027-01-01": {
+          "k": "closed",
+          "why": "New Year’s Day",
+          "ok": true
+        },
+        "2027-01-18": {
+          "k": "early",
+          "t": "13:30",
+          "why": "Martin Luther King Jr. Day",
+          "ok": true
+        },
+        "2027-02-15": {
+          "k": "early",
+          "t": "13:30",
+          "why": "Presidents’ Day",
+          "ok": true
+        },
+        "2027-03-26": {
+          "k": "closed",
+          "why": "Good Friday",
+          "ok": true
+        },
+        "2027-05-31": {
+          "k": "early",
+          "t": "13:30",
+          "why": "Memorial Day",
+          "ok": true
+        },
+        "2027-06-18": {
+          "k": "early",
+          "t": "12:00",
+          "why": "Juneteenth (observed)",
+          "ok": true
+        },
+        "2027-07-05": {
+          "k": "early",
+          "t": "13:30",
+          "why": "Independence Day (observed)",
+          "ok": true
+        },
+        "2027-09-06": {
+          "k": "early",
+          "t": "13:30",
+          "why": "Labor Day",
+          "ok": true
+        },
+        "2027-11-25": {
+          "k": "early",
+          "t": "13:30",
+          "why": "Thanksgiving Day",
+          "ok": true
+        },
+        "2027-11-26": {
+          "k": "early",
+          "t": "13:45",
+          "why": "Day after Thanksgiving",
+          "ok": true
+        },
+        "2027-12-24": {
+          "k": "closed",
+          "why": "Christmas Day (observed)",
+          "ok": true
+        }
+      }
+    }
+  },
+  "days": {
+    "2026-11-26": {
+      "k": "early",
+      "t": "12:00",
+      "why": "Thanksgiving Day",
+      "ok": true
+    },
+    "2026-11-27": {
+      "k": "early",
+      "t": "12:15",
+      "why": "Day after Thanksgiving",
+      "ok": true
+    },
+    "2026-12-24": {
+      "k": "early",
+      "t": "12:15",
+      "why": "Christmas Eve",
+      "ok": true
+    },
+    "2026-12-25": {
+      "k": "closed",
+      "why": "Christmas Day",
+      "ok": true
+    },
+    "2027-01-01": {
+      "k": "closed",
+      "why": "New Year’s Day",
+      "ok": true
+    },
+    "2027-01-18": {
+      "k": "early",
+      "t": "12:00",
+      "why": "Martin Luther King Jr. Day",
+      "ok": true
+    },
+    "2027-02-15": {
+      "k": "early",
+      "t": "12:00",
+      "why": "Presidents’ Day",
+      "ok": true
+    },
+    "2027-03-26": {
+      "k": "closed",
+      "why": "Good Friday",
+      "ok": true
+    },
+    "2027-05-31": {
+      "k": "early",
+      "t": "12:00",
+      "why": "Memorial Day",
+      "ok": true
+    },
+    "2027-06-18": {
+      "k": "early",
+      "t": "12:00",
+      "why": "Juneteenth (observed)",
+      "ok": true
+    },
+    "2027-07-05": {
+      "k": "early",
+      "t": "12:00",
+      "why": "Independence Day (observed)",
+      "ok": true
+    },
+    "2027-09-06": {
+      "k": "early",
+      "t": "12:00",
+      "why": "Labor Day",
+      "ok": true
+    },
+    "2027-11-25": {
+      "k": "early",
+      "t": "12:00",
+      "why": "Thanksgiving Day",
+      "ok": true
+    },
+    "2027-11-26": {
+      "k": "early",
+      "t": "12:15",
+      "why": "Day after Thanksgiving",
+      "ok": true
+    },
+    "2027-12-24": {
+      "k": "closed",
+      "why": "Christmas Day (observed)",
+      "ok": true
+    }
+  }
+}
